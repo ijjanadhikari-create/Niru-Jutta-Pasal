@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niru Jutta Pasal | Quality Footwear & Accessories</title>
+    <style>
+        /* --- Stylesheet --- */
+        :root {
+            --primary: #1a1a1a;    /* Sleek Black */
+            --accent: #d35400;     /* Vibrant Orange for 'Shop Now' feel */
+            --secondary: #2980b9;  /* Trustworthy Blue */
+            --light: #f9f9f9;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: #fff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header & Nav */
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            color: #fff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=2012&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 20px; }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-header {
+            border-left: 5px solid var(--accent);
+            padding-left: 15px;
+            margin: 40px 0 20px;
+            font-size: 1.8rem;
+        }
+
+        /* Product Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .item-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+            border: 1px solid #eee;
+        }
+
+        .item-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .item-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .item-info h3 { margin-bottom: 10px; color: var(--primary); }
+        .price-tag {
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .category-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #888;
+            letter-spacing: 1px;
+        }
+
+        /* Featured Section */
+        .featured-banner {
+            background-color: var(--light);
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        /* Footer / Contact */
+        .footer {
+            background-color: var(--primary);
+            color: #ccc;
+            padding: 50px 5% 20px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer h4 { color: #fff; margin-bottom: 15px; }
+
+        .location-tag {
+            background: #333;
+            padding: 15px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2rem; }
+            header { flex-direction: column; }
+            nav { margin-top: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>NIRU JUTTA PASAL</h1>
+        </div>
+        <nav>
+            <a href="#shoes">Footwear</a>
+            <a href="#bags">Bags & Purses</a>
+            <a href="#clothes">School & Clothing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Quality Footwear for Every Step</h2>
+        <p>Specializing in Sports, Party, and School Wear</p>
+        <a href="#shoes" style="background:var(--accent); color:white; padding:12px 25px; text-decoration:none; border-radius:5px; font-weight:bold;">View Collection</a>
+    </section>
+
+    <div class="container">
+        
+        <h2 class="section-header" id="shoes">Footwear Collection</h2>
+        <div class="grid">
+            <div class="item-card">
+                <div class="item-info">
+                    <span class="category-label">Ladies Special</span>
+                    <h3>Sports Shoes</h3>
+                    <p>Lightweight & Breathable</p>
+                    <span class="price-tag">Rs. 900 - Rs. 2,200</span>
+                </div>
+            </div>
+            <div class="item-card">
+                <div class="item-info">
+                    <span class="category-label">Occasion</span>
+                    <h3>Party Wear Sandals</h3>
+                    <p>Elegant designs for Men & Women</p>
+                    <span class="price-tag">Best Prices</span>
+                </div>
+            </div>
+            <div class="item-card">
+                <div class="item-info">
+                    <span class="category-label">Education</span>
+                    <h3>School Shoes</h3>
+                    <p>Durable shoes for daily student life</p>
+                    <span class="price-tag">All Sizes Available</span>
+                </div>
+            </div>
+            <div class="item-card">
+                <div class="item-info">
+                    <span class="category-label">Daily Wear</span>
+                    <h3>Slippers & Sandals</h3>
+                    <p>Comfortable indoor and outdoor wear</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-header" id="bags">Bags & Accessories</h2>
+        <div class="grid">
+            <div class="item-card">
+                <div class="item-info">
+                    <span class="category-label">All Ages</span>
+                    <h3>Backpacks & Bags</h3>
+                    <p>For kids, students, and elders</p>
+                </div>
+            </div>
+            <div class="item-card">
+                <div class="item-info">
+                    <span class="category-label">Fashion</span>
+                    <h3>Purses & Wallets</h3>
+                    <p>Quality leather and trendy designs</p>
+                </div>
+            </div>
+            <div class="item-card">
+                <div class="item-info">
+                    <span class="category-label">Weather</span>
+                    <h3>Premium Umbrellas</h3>
+                    <p>Rain or Shine - We've got you covered</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="featured-banner" id="clothes">
+            <h2 style="color: var(--primary);">Clothing & Essentials</h2>
+            <p>We provide School Socks, Outwear, and various Clothing items as per your need.</p>
+        </div>
+
+    </div>
+
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div>
+                <h4>About Niru Jutta Pasal</h4>
+                <p>Providing the best quality footwear and fashion accessories in Bhaktapur. We prioritize customer satisfaction and durable products.</p>
+            </div>
+            <div>
+                <h4>Visit Our Shop</h4>
+                <div class="location-tag">
+                    <p>📍 Balkot-2, Bhaktapur, Nepal</p>
+                    <p>📞 Phone: [9841457364
+or 9841081655]</p>
+                </div>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <p>• Men's Wear<br>• Ladies Collection<br>• Kids & School</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Niru Jutta Pasal. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
